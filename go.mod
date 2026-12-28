@@ -1,6 +1,6 @@
 module github.com/bnb-chain/greenfield
 
-go 1.21
+go 1.21.0
 
 require (
 	cosmossdk.io/api v0.4.0
@@ -22,7 +22,7 @@ require (
 	github.com/prysmaticlabs/prysm/v5 v5.0.3
 	github.com/rakyll/statik v0.1.7
 	github.com/samber/lo v1.37.0
-	github.com/spf13/cast v1.6.0
+	github.com/spf13/cast v1.11.0
 	github.com/spf13/cobra v1.8.0
 	github.com/spf13/pflag v1.0.5
 	github.com/spf13/viper v1.18.2
