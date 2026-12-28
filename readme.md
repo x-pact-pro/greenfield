@@ -1,5 +1,9 @@
 # Greenfield
 
+[![Build](https://github.com/x-pact-pro/greenfield/actions/workflows/build.yml/badge.svg)](https://github.com/x-pact-pro/greenfield/actions/workflows/build.yml)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](COPYING)
+[![GitHub stars](https://img.shields.io/github/stars/x-pact-pro/greenfield?style=flat)](https://github.com/x-pact-pro/greenfield/stargazers)
+
 ![banner](./asset/static/banner.png)
 
 Official Golang implementation of the Greenfield Blockchain. It uses [cometbft](https://github.com/cometbft/cometbft/)
