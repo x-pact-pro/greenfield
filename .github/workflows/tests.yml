@@ -20,7 +20,7 @@ jobs:
       CGO_CFLAGS_ALLOW: "-O -D__BLST_PORTABLE__"
     steps:
     - name: Install Go
-      uses: actions/setup-go@v3
+      uses: actions/setup-go@v7
       with:
         go-version: ${{ matrix.go-version }}
     - name: Checkout code

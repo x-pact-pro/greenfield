@@ -23,7 +23,7 @@ jobs:
       - uses: bufbuild/buf-setup-action@v1.28.0
       - run: buf format --diff --exit-code
       - name: Install Go
-        uses: actions/setup-go@v3
+        uses: actions/setup-go@v7
         with:
           go-version: ${{ matrix.go-version }}
       - name: Test protobuf changes generates new go files
